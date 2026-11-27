@@ -50,7 +50,7 @@ Los siguientes valores corresponden al año simulado completo, tal como se muest
 | Conversions | 64K | Total de conversiones |
 | Conversion Rate | 4.83% | Conversiones divididas entre clics |
 
-### Hallazgos principales
+### Insights clave
 
 - **Programmatic lidera en alcance:** aproximadamente 35.1 millones de impresiones, equivalentes a la mitad del total, pero con un CTR de 0.78%. Esto ilustra la diferencia entre alcance e interacción.
 - **Paid Search destaca en interacción y conversiones:** un CTR de 5.91% y 31,104 conversiones, aproximadamente el 49% de las conversiones totales de todos los canales.
@@ -133,7 +133,7 @@ The following values represent the full simulated year, as displayed in the dash
 | Conversions | 64K | Total conversions |
 | Conversion Rate | 4.83% | Conversions divided by clicks |
 
-### Key findings
+### Key Insights
 
 - **Programmatic drives reach:** approximately 35.1 million impressions, or half of all impressions, but with a CTR of 0.78%. This illustrates the distinction between reach and engagement.
 - **Paid Search delivers strong engagement and conversions:** a CTR of 5.91% and 31,104 conversions, approximately 49% of total conversions across all channels.
