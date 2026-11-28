@@ -83,9 +83,9 @@ python generate_synthetic_data.py
 
 ### Origen del proyecto y contribución
 
-Este proyecto surgió de un [ejercicio de recreación de dashboards de Technical Customer Success](https://github.com/ej29-r3d/Marketing-Analytics-Assignments/tree/main/tcs-assignment) de acceso público. La versión para el portafolio adapta la distribución de referencia con un estilo visual personalizado y elimina la identidad corporativa original. Es un ejercicio independiente de portafolio, no un dashboard oficial de la empresa ni un proyecto para un cliente.
+Este proyecto fue desarrollado como parte de un ejercicio práctico de Business Intelligence, enfocado en el análisis del rendimiento de campañas de marketing digital y la presentación de indicadores clave para facilitar la toma de decisiones.
 
-Mi contribución se centra en la implementación del reporte de Power BI, la configuración de su modelo de datos, medidas, filtros interactivos y visualizaciones, así como la adaptación de su presentación visual. Se utilizó asistencia de IA durante el desarrollo, incluida la generación del conjunto de datos sintéticos y su script de Python. Los materiales originales de referencia no se incluyen en este repositorio.
+Mi contribución se centra en la implementación del reporte en Power BI, la configuración del modelo de datos, la creación de medidas DAX, la incorporación de filtros interactivos y el diseño y personalización de visualizaciones. Se utilizó inteligencia artificial para generar el conjunto de datos sintéticos y su correspondiente script de Python.
 
 ---
 
@@ -166,9 +166,9 @@ python generate_synthetic_data.py
 
 ### Project background and contribution
 
-This project originated from a publicly accessible [Technical Customer Success dashboard recreation challenge](https://github.com/ej29-r3d/Marketing-Analytics-Assignments/tree/main/tcs-assignment). The portfolio version adapts the reference layout with personalized visual styling and removes the original company branding. It is an independent portfolio exercise, not an official company dashboard or client engagement.
+This project was developed as part of a practical Business Intelligence exercise focused on analyzing digital marketing campaign performance and presenting key performance indicators to support decision-making.
 
-My contribution focuses on implementing the Power BI report, configuring its data model, measures, interactive filters and visualizations, and adapting its visual presentation. AI assistance was used during development, including generating the synthetic dataset and its Python script. The original reference materials are not included in this repository.
+My contribution focuses on implementing the Power BI report, configuring the data model, creating DAX measures, incorporating interactive filters, and designing and customizing visualizations. Artificial intelligence was used to generate the synthetic dataset and its corresponding Python script.
 
 ---
 
